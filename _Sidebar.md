@@ -1,5 +1,5 @@
 <details open>
-<summary>[Home](https://github.com/Aevum11/NWE_Testing/wiki)</summary>
+[Home](https://github.com/Aevum11/NWE_Testing/wiki)
 
 [.editorconfig](https://github.com/Aevum11/NWE_Testing/wiki/.editorconfig)
 
