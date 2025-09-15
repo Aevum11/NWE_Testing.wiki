@@ -25,7 +25,7 @@
     <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/labeler.yml">labeler.yml</a></li>
     <li>
       <details>
-        <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/workflows">workflows</a></summary>
+        <summary>workflows</summary>
         <ul>
           <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/workflows/commit.yml">commit.yml</a></li>
           <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/workflows/label.yml">label.yml</a></li>
