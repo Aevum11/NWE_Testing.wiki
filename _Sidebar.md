@@ -1,482 +1,588 @@
-[Home](https://github.com/Aevum11/NWE_Testing/wiki)
-+ [.editorconfig](https://github.com/Aevum11/NWE_Testing/wiki/.editorconfig)
-+ [.gitattributes](https://github.com/Aevum11/NWE_Testing/wiki/.gitattributes)
-+ [.gitignore](https://github.com/Aevum11/NWE_Testing/wiki/.gitignore)
-+ [C2C1.ico](https://github.com/Aevum11/NWE_Testing/wiki/C2C1.ico)
-+ [C2C2.ico](https://github.com/Aevum11/NWE_Testing/wiki/C2C2.ico)
-+ [C2C3.ico](https://github.com/Aevum11/NWE_Testing/wiki/C2C3.ico)
-+ [C2C4.ico](https://github.com/Aevum11/NWE_Testing/wiki/C2C4.ico)
-+ [Caveman2Cosmos.ini](https://github.com/Aevum11/NWE_Testing/wiki/Caveman2Cosmos.ini)
-+ [DevSetup.bat](https://github.com/Aevum11/NWE_Testing/wiki/DevSetup.bat)
-+ [LaunchC2C.bat](https://github.com/Aevum11/NWE_Testing/wiki/LaunchC2C.bat)
-+ [Notes for the next breaking of save game compatability cycle.txt](https://github.com/Aevum11/NWE_Testing/wiki/Notes%20for%20the%20next%20breaking%20of%20save%20game%20compatability%20cycle.txt)
-+ [README.md](https://github.com/Aevum11/NWE_Testing/wiki/README.md)
-+ [appveyor.yml](https://github.com/Aevum11/NWE_Testing/wiki/appveyor.yml)
-+ [svn_copy_exclude_list.txt](https://github.com/Aevum11/NWE_Testing/wiki/svn_copy_exclude_list.txt)
-+ [svn_copy_exclude_list2.txt](https://github.com/Aevum11/NWE_Testing/wiki/svn_copy_exclude_list2.txt)
-+ Assets
-  + [CityViewMap.xml](https://github.com/Aevum11/NWE_Testing/wiki/Assets/CityViewMap.xml)
-  + [GlobalDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/Assets/GlobalDefines.xml)
-  + Art
-    + [Icons](https://github.com/Aevum11/NWE_Testing/wiki/Assets/Art/Icons)
-  + Interface
-    + [Icons](https://github.com/Aevum11/NWE_Testing/wiki/Assets/Interface/Icons)
-  + XML
-    + [Icons](https://github.com/Aevum11/NWE_Testing/wiki/Assets/XML/Icons)
-+ CvGameCoreDLL
-  + [CvDllDecompiler.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllDecompiler.cpp)
-  + [CvDllDecompiler.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllDecompiler.h)
-  + [CvDllPythonInterface1.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface1.cpp)
-  + [CvDllPythonInterface1.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface1.h)
-  + [CvDllPythonInterface2.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface2.cpp)
-  + [CvDllPythonInterface2.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface2.h)
-  + [CvGameCoreDLL.rc](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvGameCoreDLL.rc)
-  + [stdafx.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/stdafx.cpp)
-  + [stdafx.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/stdafx.h)
-  + Cv
-    + AI
-      + [CvAI.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvAI.h)
-      + [CvAI_Production.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvAI_Production.cpp)
-      + [CvAI_Production.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvAI_Production.h)
-      + [CvCityAI.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvCityAI.cpp)
-      + [CvCityAI.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvCityAI.h)
-      + [CvPlayerAI.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvPlayerAI.cpp)
-      + [CvPlayerAI.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvPlayerAI.h)
-      + [CvUnitAI.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvUnitAI.cpp)
-      + [CvUnitAI.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvUnitAI.h)
-    + Enums
-      + [CvEnums.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Enums/CvEnums.h)
-    + Game
-      + [CvDeal.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvDeal.cpp)
-      + [CvDeal.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvDeal.h)
-      + [CvGame.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGame.cpp)
-      + [CvGame.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGame.h)
-      + [CvGameAI.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameAI.cpp)
-      + [CvGameAI.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameAI.h)
-      + [CvGameCoreUtils.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameCoreUtils.cpp)
-      + [CvGameCoreUtils.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameCoreUtils.h)
-      + [CvGlobals.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGlobals.cpp)
-      + [CvGlobals.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGlobals.h)
-      + [CvMap.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMap.cpp)
-      + [CvMap.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMap.h)
-      + [CvMapGenerator.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMapGenerator.cpp)
-      + [CvMapGenerator.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMapGenerator.h)
-      + [CvPlot.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlot.cpp)
-      + [CvPlot.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlot.h)
-      + [CvPlotGroup.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlotGroup.cpp)
-      + [CvPlotGroup.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlotGroup.h)
-      + [CvRandom.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvRandom.cpp)
-      + [CvRandom.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvRandom.h)
-      + [CvReplayInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayInfo.cpp)
-      + [CvReplayInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayInfo.h)
-      + [CvReplayMessage.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayMessage.cpp)
-      + [CvReplayMessage.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayMessage.h)
-      + [CvTeam.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvTeam.cpp)
-      + [CvTeam.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvTeam.h)
-    + Info
-      + [CvArea.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvArea.cpp)
-      + [CvArea.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvArea.h)
-      + [CvCacheOptions.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCacheOptions.h)
-      + [CvCity.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCity.cpp)
-      + [CvCity.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCity.h)
-      + [CvCivilizationInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCivilizationInfo.cpp)
-      + [CvCivilizationInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCivilizationInfo.h)
-      + [CvColorInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvColorInfo.cpp)
-      + [CvColorInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvColorInfo.h)
-      + [CvDiplomacyInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvDiplomacyInfo.cpp)
-      + [CvDiplomacyInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvDiplomacyInfo.h)
-      + [CvEffectInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEffectInfo.cpp)
-      + [CvEffectInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEffectInfo.h)
-      + [CvEmphasizeInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEmphasizeInfo.cpp)
-      + [CvEmphasizeInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEmphasizeInfo.h)
-      + [CvEntity.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEntity.cpp)
-      + [CvEntity.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEntity.h)
-      + [CvEraInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEraInfo.cpp)
-      + [CvEraInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEraInfo.h)
-      + [CvFootstepAudioInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioInfo.cpp)
-      + [CvFootstepAudioInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioInfo.h)
-      + [CvFootstepAudioMgr.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioMgr.cpp)
-      + [CvFootstepAudioMgr.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioMgr.h)
-      + [CvGameSpeedInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGameSpeedInfo.cpp)
-      + [CvGameSpeedInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGameSpeedInfo.h)
-      + [CvGoodyInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGoodyInfo.cpp)
-      + [CvGoodyInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGoodyInfo.h)
-      + [CvGraphicOptionInfos.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGraphicOptionInfos.cpp)
-      + [CvGraphicOptionInfos.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGraphicOptionInfos.h)
-      + [CvHandicapInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvHandicapInfo.cpp)
-      + [CvHandicapInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvHandicapInfo.h)
-      + [CvInfoBase.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvInfoBase.h)
-      + [CvLeaderHeadInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvLeaderHeadInfo.cpp)
-      + [CvLeaderHeadInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvLeaderHeadInfo.h)
-      + [CvMissionInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvMissionInfo.cpp)
-      + [CvMissionInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvMissionInfo.h)
-      + [CvPlayer.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayer.cpp)
-      + [CvPlayer.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayer.h)
-      + [CvPlayerColorInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayerColorInfo.cpp)
-      + [CvPlayerColorInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayerColorInfo.h)
-      + [CvProcessInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProcessInfo.cpp)
-      + [CvProcessInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProcessInfo.h)
-      + [CvProjectInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProjectInfo.cpp)
-      + [CvProjectInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProjectInfo.h)
-      + [CvPromotionInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPromotionInfo.cpp)
-      + [CvPromotionInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPromotionInfo.h)
-      + [CvRouteInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvRouteInfo.cpp)
-      + [CvRouteInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvRouteInfo.h)
-      + [CvSpecialistInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvSpecialistInfo.cpp)
-      + [CvSpecialistInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvSpecialistInfo.h)
-      + [CvTechInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTechInfo.cpp)
-      + [CvTechInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTechInfo.h)
-      + [CvTraitInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTraitInfo.cpp)
-      + [CvTraitInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTraitInfo.h)
-      + [CvUnit.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnit.cpp)
-      + [CvUnit.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnit.h)
-      + [CvUnitCombatInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitCombatInfo.cpp)
-      + [CvUnitCombatInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitCombatInfo.h)
-      + [CvUnitInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitInfo.cpp)
-      + [CvUnitInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitInfo.h)
-      + [CvVoteInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteInfo.cpp)
-      + [CvVoteInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteInfo.h)
-      + [CvVoteSourceInfo.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteSourceInfo.cpp)
-      + [CvVoteSourceInfo.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteSourceInfo.h)
-    + Player
-      + [CvPlayerOptions.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Player/CvPlayerOptions.cpp)
-      + [CvPlayerOptions.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Player/CvPlayerOptions.h)
-    + SelectionGroup
-      + [CvSelectionGroup.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/SelectionGroup/CvSelectionGroup.cpp)
-      + [CvSelectionGroup.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/SelectionGroup/CvSelectionGroup.h)
-    + Structs
-      + [CvStructs.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Structs/CvStructs.h)
-    + Unit
-      + [CvUnitMovement.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Unit/CvUnitMovement.cpp)
-      + [CvUnitMovement.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Unit/CvUnitMovement.h)
-    + WorldBuilder
-      + [CvWorldBuilderMapMgr.cpp](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/WorldBuilder/CvWorldBuilderMapMgr.cpp)
-      + [CvWorldBuilderMapMgr.h](https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/WorldBuilder/CvWorldBuilderMapMgr.h)
-+ Modules
-  + CvGameCore
-    + [CMakeLists.txt](https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/CMakeLists.txt)
-    + [CMakePresets.json](https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/CMakePresets.json)
-    + [PythonCallbackDefines.h](https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackDefines.h)
-    + [PythonCallbackIncludes.h](https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackIncludes.h)
-    + [PythonCallbackProxies.cpp](https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackProxies.cpp)
-    + [PythonCallbackProxies.h](https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackProxies.h)
-  + Python
-    + [CMakeLists.txt](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CMakeLists.txt)
-    + [CvEventInterface.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CvEventInterface.py)
-    + [CvGameInterface.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CvGameInterface.py)
-    + [CyGlobalContext.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CyGlobalContext.py)
-    + [PyLimitInfo.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/PyLimitInfo.py)
-    + [PyPlayer.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/PyPlayer.py)
-    + Screens
-      + Interface
-        + [MainInterface.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/Screens/Interface/MainInterface.py)
-      + WB
-        + [WBPlayerEditScreen.py](https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/Screens/WB/WBPlayerEditScreen.py)
-+ ModulesPython
-  + Entry
-    + [__init__.py](https://github.com/Aevum11/NWE_Testing/wiki/ModulesPython/Entry/__init__.py)
-  + Screens
-    + [MainInterface.py](https://github.com/Aevum11/NWE_Testing/wiki/ModulesPython/Screens/MainInterface.py)
-+ ReadMe
-  + [ReadMe.txt](https://github.com/Aevum11/NWE_Testing/wiki/ReadMe/ReadMe.txt)
-+ XML
-  + Buildings
-    + [BuildingInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Buildings/BuildingInfos.xml)
-  + Civics
-    + [CivicInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Civics/CivicInfos.xml)
-  + Civilizations
-    + [CivilizationInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Civilizations/CivilizationInfos.xml)
-  + GameInfo
-    + [AudioDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioDefines.xml)
-    + [AudioLooks.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioLooks.xml)
-    + [AudioSocial.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioSocial.xml)
-    + [AudioThemes.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioThemes.xml)
-    + [DiplomacyInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/DiplomacyInfos.xml)
-    + [EraInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/EraInfos.xml)
-    + [FootstepAudioDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/FootstepAudioDefines.xml)
-    + [FootstepAudioTags.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/FootstepAudioTags.xml)
-    + [GameSpeedInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/GameSpeedInfos.xml)
-    + [GlobalDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/GlobalDefines.xml)
-    + [GraphicOptionInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/GraphicOptionInfos.xml)
-    + [HandicapInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/HandicapInfos.xml)
-    + [MainEvents.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/MainEvents.xml)
-    + [VoteInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/VoteInfos.xml)
-    + [VoteSourceInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/VoteSourceInfos.xml)
-  + GlobalDefines
-    + [CvGlobalDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/GlobalDefines/CvGlobalDefines.xml)
-  + Interfaces
-    + [MainInterface.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Interfaces/MainInterface.xml)
-  + LeaderHeads
-    + [LeaderHeadInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/LeaderHeads/LeaderHeadInfos.xml)
-  + Maps
-    + [MapScripts.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Maps/MapScripts.xml)
-  + Misc
-    + [ArtDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/ArtDefines.xml)
-    + [ColorInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/ColorInfos.xml)
-    + [EmphasizeInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/EmphasizeInfos.xml)
-    + [GoodyInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/GoodyInfos.xml)
-    + [PlayerColorInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/PlayerColorInfos.xml)
-    + [ReligionInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/ReligionInfos.xml)
-    + [RouteInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/RouteInfos.xml)
-    + [SpecialistInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/SpecialistInfos.xml)
-    + [TraitInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/TraitInfos.xml)
-  + Projects
-    + [ProjectInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Projects/ProjectInfos.xml)
-  + Religions
-    + [ReligionInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Religions/ReligionInfos.xml)
-  + Text
-    + [GameText_Civ4.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Text/GameText_Civ4.xml)
-    + [GameText_Civ4Original.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Text/GameText_Civ4Original.xml)
-  + Units
-    + [PromotionInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Units/PromotionInfos.xml)
-    + [UnitCombatInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Units/UnitCombatInfos.xml)
-    + [UnitInfos.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/Units/UnitInfos.xml)
-  + WorldBuilder
-    + [WBDefines.xml](https://github.com/Aevum11/NWE_Testing/wiki/XML/WorldBuilder/WBDefines.xml)
-+ art
-  + Effects
-    + [Explosion_Sea_Small.efx](https://github.com/Aevum11/NWE_Testing/wiki/art/Effects/Explosion_Sea_Small.efx)
-    + Maya
-      + [Explosion_Sea_Small.maya](https://github.com/Aevum11/NWE_Testing/wiki/art/Effects/Maya/Explosion_Sea_Small.maya)
-  + Interface
-    + Buttons
-      + [Button_CityScreen_Production_Cancel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel.dds)
-      + [Button_CityScreen_Production_Cancel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel.ddsx)
-      + [Button_CityScreen_Production_Cancel_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_S.dds)
-      + [Button_CityScreen_Production_Cancel_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_S.ddsx)
-      + [Button_CityScreen_Production_Cancel_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_T.dds)
-      + [Button_CityScreen_Production_Cancel_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_T.ddsx)
-      + [Button_CityScreen_Production_Cancel_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_TGA.dds)
-      + [Button_CityScreen_Production_Cancel_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_TGA.ddsx)
-      + [Button_CityScreen_Production_Confirm.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm.dds)
-      + [Button_CityScreen_Production_Confirm.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm.ddsx)
-      + [Button_CityScreen_Production_Confirm_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_S.dds)
-      + [Button_CityScreen_Production_Confirm_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_S.ddsx)
-      + [Button_CityScreen_Production_Confirm_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_T.dds)
-      + [Button_CityScreen_Production_Confirm_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_T.ddsx)
-      + [Button_CityScreen_Production_Confirm_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_TGA.dds)
-      + [Button_CityScreen_Production_Confirm_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_TGA.ddsx)
-      + [Button_CityScreen_Production_Hurry.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry.dds)
-      + [Button_CityScreen_Production_Hurry.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry.ddsx)
-      + [Button_CityScreen_Production_Hurry_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_S.dds)
-      + [Button_CityScreen_Production_Hurry_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_S.ddsx)
-      + [Button_CityScreen_Production_Hurry_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_T.dds)
-      + [Button_CityScreen_Production_Hurry_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_T.ddsx)
-      + [Button_CityScreen_Production_Hurry_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_TGA.dds)
-      + [Button_CityScreen_Production_Hurry_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_TGA.ddsx)
-      + [Button_CityScreen_Production_Sleep.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep.dds)
-      + [Button_CityScreen_Production_Sleep.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep.ddsx)
-      + [Button_CityScreen_Production_Sleep_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_S.dds)
-      + [Button_CityScreen_Production_Sleep_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_S.ddsx)
-      + [Button_CityScreen_Production_Sleep_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_T.dds)
-      + [Button_CityScreen_Production_Sleep_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_T.ddsx)
-      + [Button_CityScreen_Production_Sleep_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_TGA.dds)
-      + [Button_CityScreen_Production_Sleep_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_TGA.ddsx)
-      + [Button_Exit.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit.dds)
-      + [Button_Exit.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit.ddsx)
-      + [Button_Exit_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_S.dds)
-      + [Button_Exit_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_S.ddsx)
-      + [Button_Exit_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_T.dds)
-      + [Button_Exit_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_T.ddsx)
-      + [Button_Exit_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_TGA.dds)
-      + [Button_Exit_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_TGA.ddsx)
-      + [Button_Help.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help.dds)
-      + [Button_Help.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help.ddsx)
-      + [Button_Help_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_S.dds)
-      + [Button_Help_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_S.ddsx)
-      + [Button_Help_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_T.dds)
-      + [Button_Help_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_T.ddsx)
-      + [Button_Help_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_TGA.dds)
-      + [Button_Help_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_TGA.ddsx)
-      + [Button_Leader.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader.dds)
-      + [Button_Leader.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader.ddsx)
-      + [Button_Leader_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_S.dds)
-      + [Button_Leader_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_S.ddsx)
-      + [Button_Leader_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_T.dds)
-      + [Button_Leader_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_T.ddsx)
-      + [Button_Leader_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_TGA.dds)
-      + [Button_Leader_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_TGA.ddsx)
-      + [Button_Minimap.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap.dds)
-      + [Button_Minimap.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap.ddsx)
-      + [Button_Minimap_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_S.dds)
-      + [Button_Minimap_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_S.ddsx)
-      + [Button_Minimap_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_T.dds)
-      + [Button_Minimap_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_T.ddsx)
-      + [Button_Minimap_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_TGA.dds)
-      + [Button_Minimap_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_TGA.ddsx)
-      + [Button_Turn.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn.dds)
-      + [Button_Turn.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn.ddsx)
-      + [Button_Turn_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_S.dds)
-      + [Button_Turn_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_S.ddsx)
-      + [Button_Turn_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_T.dds)
-      + [Button_Turn_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_T.ddsx)
-      + [Button_Turn_TGA.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_TGA.dds)
-      + [Button_Turn_TGA.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_TGA.ddsx)
-    + CityScreen
-      + [Background.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Background.dds)
-      + [Background.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Background.ddsx)
-      + [BuildingBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/BuildingBG.dds)
-      + [BuildingBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/BuildingBG.ddsx)
-      + [CityScreen.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/CityScreen.dds)
-      + [CityScreen.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/CityScreen.ddsx)
-      + [Culture.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Culture.dds)
-      + [Culture.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Culture.ddsx)
-      + [CultureBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/CultureBG.dds)
-      + [CultureBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/CultureBG.ddsx)
-      + [CulturePanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/CulturePanel.dds)
-      + [CulturePanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/CulturePanel.ddsx)
-      + [Espionage.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Espionage.dds)
-      + [Espionage.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Espionage.ddsx)
-      + [EspionageBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/EspionageBG.dds)
-      + [EspionageBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/EspionageBG.ddsx)
-      + [Health.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Health.dds)
-      + [Health.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Health.ddsx)
-      + [HealthBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/HealthBG.dds)
-      + [HealthBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/HealthBG.ddsx)
-      + [HealthPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/HealthPanel.dds)
-      + [HealthPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/HealthPanel.ddsx)
-      + [InfoPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/InfoPanel.dds)
-      + [InfoPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/InfoPanel.ddsx)
-      + [LeftPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/LeftPanel.dds)
-      + [LeftPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/LeftPanel.ddsx)
-      + [LeftPanelTop.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/LeftPanelTop.dds)
-      + [LeftPanelTop.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/LeftPanelTop.ddsx)
-      + [Overlay.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Overlay.dds)
-      + [Overlay.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Overlay.ddsx)
-      + [Production.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Production.dds)
-      + [Production.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Production.ddsx)
-      + [ProductionBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ProductionBG.dds)
-      + [ProductionBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ProductionBG.ddsx)
-      + [ProductionPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ProductionPanel.dds)
-      + [ProductionPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ProductionPanel.ddsx)
-      + [Religion.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Religion.dds)
-      + [Religion.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Religion.ddsx)
-      + [ReligionBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ReligionBG.dds)
-      + [ReligionBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ReligionBG.ddsx)
-      + [ReligionPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ReligionPanel.dds)
-      + [ReligionPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ReligionPanel.ddsx)
-      + [Research.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Research.dds)
-      + [Research.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/Research.ddsx)
-      + [ResearchBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ResearchBG.dds)
-      + [ResearchBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ResearchBG.ddsx)
-      + [ResearchPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ResearchPanel.dds)
-      + [ResearchPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/ResearchPanel.ddsx)
-      + [RightPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/RightPanel.dds)
-      + [RightPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/RightPanel.ddsx)
-      + [RightPanelTop.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/RightPanelTop.dds)
-      + [RightPanelTop.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/RightPanelTop.ddsx)
-      + [TopPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/TopPanel.dds)
-      + [TopPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/CityScreen/TopPanel.ddsx)
-    + Diplomacy
-      + [DiploBackground.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploBackground.dds)
-      + [DiploBackground.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploBackground.ddsx)
-      + [DiploLeader.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploLeader.dds)
-      + [DiploLeader.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploLeader.ddsx)
-      + [DiploPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploPanel.dds)
-      + [DiploPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploPanel.ddsx)
-      + [DiploTrade.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploTrade.dds)
-      + [DiploTrade.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Diplomacy/DiploTrade.ddsx)
-    + LeaderHeads
-      + [Leader_Head_Icon_Atlas.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/LeaderHeads/Leader_Head_Icon_Atlas.dds)
-      + [Leader_Head_Icon_Atlas.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/LeaderHeads/Leader_Head_Icon_Atlas.ddsx)
-      + [LeaderHead.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/LeaderHeads/LeaderHead.dds)
-      + [LeaderHead.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/LeaderHeads/LeaderHead.ddsx)
-    + Map
-      + [Minimap.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Map/Minimap.dds)
-      + [Minimap.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Map/Minimap.ddsx)
-      + [Minimap_Overlay.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Map/Minimap_Overlay.dds)
-      + [Minimap_Overlay.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Map/Minimap_Overlay.ddsx)
-      + [Minimap_Overlay_Mask.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Map/Minimap_Overlay_Mask.dds)
-      + [Minimap_Overlay_Mask.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Map/Minimap_Overlay_Mask.ddsx)
-    + TechTree
-      + [TechTree.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree.dds)
-      + [TechTree.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree.ddsx)
-      + [TechTree_Arrow.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Arrow.dds)
-      + [TechTree_Arrow.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Arrow.ddsx)
-      + [TechTree_Background.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Background.dds)
-      + [TechTree_Background.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Background.ddsx)
-      + [TechTree_Button.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Button.dds)
-      + [TechTree_Button.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Button.ddsx)
-      + [TechTree_Button_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Button_S.dds)
-      + [TechTree_Button_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Button_S.ddsx)
-      + [TechTree_Button_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Button_T.dds)
-      + [TechTree_Button_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Button_T.ddsx)
-      + [TechTree_Fade.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Fade.dds)
-      + [TechTree_Fade.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Fade.ddsx)
-      + [TechTree_Glow.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Glow.dds)
-      + [TechTree_Glow.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Glow.ddsx)
-      + [TechTree_Prereq.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Prereq.dds)
-      + [TechTree_Prereq.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Prereq.ddsx)
-      + [TechTree_Prereq_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Prereq_S.dds)
-      + [TechTree_Prereq_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Prereq_S.ddsx)
-      + [TechTree_Prereq_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Prereq_T.dds)
-      + [TechTree_Prereq_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Prereq_T.ddsx)
-      + [TechTree_Scroll.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Scroll.dds)
-      + [TechTree_Scroll.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Scroll.ddsx)
-      + [TechTree_Tech.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Tech.dds)
-      + [TechTree_Tech.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Tech.ddsx)
-      + [TechTree_Tech_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Tech_S.dds)
-      + [TechTree_Tech_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Tech_S.ddsx)
-      + [TechTree_Tech_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Tech_T.dds)
-      + [TechTree_Tech_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Tech_T.ddsx)
-      + [TechTree_Top.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Top.dds)
-      + [TechTree_Top.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TechTree/TechTree_Top.ddsx)
-    + TopPanel
-      + [CityButton.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CityButton.dds)
-      + [CityButton.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CityButton.ddsx)
-      + [CityButton_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CityButton_S.dds)
-      + [CityButton_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CityButton_S.ddsx)
-      + [CityButton_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CityButton_T.dds)
-      + [CityButton_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CityButton_T.ddsx)
-      + [CivIcon.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CivIcon.dds)
-      + [CivIcon.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/CivIcon.ddsx)
-      + [Gold.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Gold.dds)
-      + [Gold.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Gold.ddsx)
-      + [GoldBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/GoldBG.dds)
-      + [GoldBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/GoldBG.ddsx)
-      + [GoldPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/GoldPanel.dds)
-      + [GoldPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/GoldPanel.ddsx)
-      + [Government.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Government.dds)
-      + [Government.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Government.ddsx)
-      + [Health.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Health.dds)
-      + [Health.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Health.ddsx)
-      + [HealthBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/HealthBG.dds)
-      + [HealthBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/HealthBG.ddsx)
-      + [HealthPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/HealthPanel.dds)
-      + [HealthPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/HealthPanel.ddsx)
-      + [InfoPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/InfoPanel.dds)
-      + [InfoPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/InfoPanel.ddsx)
-      + [LeftBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/LeftBG.dds)
-      + [LeftBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/LeftBG.ddsx)
-      + [LeftPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/LeftPanel.dds)
-      + [LeftPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/LeftPanel.ddsx)
-      + [Research.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Research.dds)
-      + [Research.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/Research.ddsx)
-      + [ResearchBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/ResearchBG.dds)
-      + [ResearchBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/ResearchBG.ddsx)
-      + [ResearchPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/ResearchPanel.dds)
-      + [ResearchPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/ResearchPanel.ddsx)
-      + [RightBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/RightBG.dds)
-      + [RightBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/RightBG.ddsx)
-      + [RightPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/RightPanel.dds)
-      + [RightPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/RightPanel.ddsx)
-      + [TopPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TopPanel.dds)
-      + [TopPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TopPanel.ddsx)
-      + [TurnCounter.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TurnCounter.dds)
-      + [TurnCounter.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TurnCounter.ddsx)
-      + [TurnCounterBG.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TurnCounterBG.dds)
-      + [TurnCounterBG.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TurnCounterBG.ddsx)
-      + [TurnCounterPanel.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TurnCounterPanel.dds)
-      + [TurnCounterPanel.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/TopPanel/TurnCounterPanel.ddsx)
-    + Victory
-      + [Victory.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Victory/Victory.dds)
-      + [Victory.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Victory/Victory.ddsx)
-    + WorldBuilder
-      + [WBButton.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBButton.dds)
-      + [WBButton.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBButton.ddsx)
-      + [WBButton_S.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBButton_S.dds)
-      + [WBButton_S.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBButton_S.ddsx)
-      + [WBButton_T.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBButton_T.dds)
-      + [WBButton_T.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBButton_T.ddsx)
-      + [WBPlayerEdit.dds](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBPlayerEdit.dds)
-      + [WBPlayerEdit.ddsx](https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/WorldBuilder/WBPlayerEdit.ddsx)
+<details>
+  <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki">🏠 Home</a></summary>
+  <ul>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.editorconfig">.editorconfig</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.gitattributes">.gitattributes</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.gitignore">.gitignore</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/C2C1.ico">C2C1.ico</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/C2C2.ico">C2C2.ico</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/C2C3.ico">C2C3.ico</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/C2C4.ico">C2C4.ico</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Caveman2Cosmos.ini">Caveman2Cosmos.ini</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/DevSetup.bat">DevSetup.bat</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/LaunchC2C.bat">LaunchC2C.bat</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Notes%20for%20the%20next%20breaking%20of%20save%20game%20compatability%20cycle.txt">Notes for the next breaking of save game compatability cycle.txt</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/README.md">README.md</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/appveyor.yml">appveyor.yml</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/svn_copy_exclude_list.txt">svn_copy_exclude_list.txt</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/svn_copy_exclude_list2.txt">svn_copy_exclude_list2.txt</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github">.github</a></summary>
+  <ul>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/labeler.yml">labeler.yml</a></li>
+    <li>
+      <details>
+        <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/workflows">workflows</a></summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/workflows/commit.yml">commit.yml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/workflows/label.yml">label.yml</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>Assets</summary>
+  <ul>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Assets/CityViewMap.xml">CityViewMap.xml</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Assets/GlobalDefines.xml">GlobalDefines.xml</a></li>
+    <li>
+      <details>
+        <summary>Art</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Assets/Art/Icons">Icons</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Interface</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Assets/Interface/Icons">Icons</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>XML</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Assets/XML/Icons">Icons</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>CvGameCoreDLL</summary>
+  <ul>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllDecompiler.cpp">CvDllDecompiler.cpp</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllDecompiler.h">CvDllDecompiler.h</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface1.cpp">CvDllPythonInterface1.cpp</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface1.h">CvDllPythonInterface1.h</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface2.cpp">CvDllPythonInterface2.cpp</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvDllPythonInterface2.h">CvDllPythonInterface2.h</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/CvGameCoreDLL.rc">CvGameCoreDLL.rc</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/stdafx.cpp">stdafx.cpp</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/stdafx.h">stdafx.h</a></li>
+    <li>
+      <details>
+        <summary>Cv</summary>
+        <ul>
+          <li>
+            <details>
+              <summary>AI</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvAI.h">CvAI.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvAI_Production.cpp">CvAI_Production.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvAI_Production.h">CvAI_Production.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvCityAI.cpp">CvCityAI.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvCityAI.h">CvCityAI.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvPlayerAI.cpp">CvPlayerAI.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvPlayerAI.h">CvPlayerAI.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvUnitAI.cpp">CvUnitAI.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/AI/CvUnitAI.h">CvUnitAI.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Enums</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Enums/CvEnums.h">CvEnums.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Game</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvDeal.cpp">CvDeal.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvDeal.h">CvDeal.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGame.cpp">CvGame.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGame.h">CvGame.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameAI.cpp">CvGameAI.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameAI.h">CvGameAI.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameCoreUtils.cpp">CvGameCoreUtils.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGameCoreUtils.h">CvGameCoreUtils.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGlobals.cpp">CvGlobals.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvGlobals.h">CvGlobals.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMap.cpp">CvMap.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMap.h">CvMap.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMapGenerator.cpp">CvMapGenerator.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvMapGenerator.h">CvMapGenerator.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlot.cpp">CvPlot.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlot.h">CvPlot.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlotGroup.cpp">CvPlotGroup.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvPlotGroup.h">CvPlotGroup.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvRandom.cpp">CvRandom.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvRandom.h">CvRandom.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayInfo.cpp">CvReplayInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayInfo.h">CvReplayInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayMessage.cpp">CvReplayMessage.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvReplayMessage.h">CvReplayMessage.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvTeam.cpp">CvTeam.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Game/CvTeam.h">CvTeam.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Info</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvArea.cpp">CvArea.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvArea.h">CvArea.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCacheOptions.h">CvCacheOptions.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCity.cpp">CvCity.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCity.h">CvCity.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCivilizationInfo.cpp">CvCivilizationInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvCivilizationInfo.h">CvCivilizationInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvColorInfo.cpp">CvColorInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvColorInfo.h">CvColorInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvDiplomacyInfo.cpp">CvDiplomacyInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvDiplomacyInfo.h">CvDiplomacyInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEffectInfo.cpp">CvEffectInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEffectInfo.h">CvEffectInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEmphasizeInfo.cpp">CvEmphasizeInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEmphasizeInfo.h">CvEmphasizeInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEntity.cpp">CvEntity.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEntity.h">CvEntity.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEraInfo.cpp">CvEraInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvEraInfo.h">CvEraInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioInfo.cpp">CvFootstepAudioInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioInfo.h">CvFootstepAudioInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioMgr.cpp">CvFootstepAudioMgr.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvFootstepAudioMgr.h">CvFootstepAudioMgr.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGameSpeedInfo.cpp">CvGameSpeedInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGameSpeedInfo.h">CvGameSpeedInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGoodyInfo.cpp">CvGoodyInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGoodyInfo.h">CvGoodyInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGraphicOptionInfos.cpp">CvGraphicOptionInfos.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvGraphicOptionInfos.h">CvGraphicOptionInfos.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvHandicapInfo.cpp">CvHandicapInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvHandicapInfo.h">CvHandicapInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvInfoBase.h">CvInfoBase.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvLeaderHeadInfo.cpp">CvLeaderHeadInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvLeaderHeadInfo.h">CvLeaderHeadInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvMissionInfo.cpp">CvMissionInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvMissionInfo.h">CvMissionInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayer.cpp">CvPlayer.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayer.h">CvPlayer.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayerColorInfo.cpp">CvPlayerColorInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPlayerColorInfo.h">CvPlayerColorInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProcessInfo.cpp">CvProcessInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProcessInfo.h">CvProcessInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProjectInfo.cpp">CvProjectInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvProjectInfo.h">CvProjectInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPromotionInfo.cpp">CvPromotionInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvPromotionInfo.h">CvPromotionInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvRouteInfo.cpp">CvRouteInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvRouteInfo.h">CvRouteInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvSpecialistInfo.cpp">CvSpecialistInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvSpecialistInfo.h">CvSpecialistInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTechInfo.cpp">CvTechInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTechInfo.h">CvTechInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTraitInfo.cpp">CvTraitInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvTraitInfo.h">CvTraitInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnit.cpp">CvUnit.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnit.h">CvUnit.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitCombatInfo.cpp">CvUnitCombatInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitCombatInfo.h">CvUnitCombatInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitInfo.cpp">CvUnitInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvUnitInfo.h">CvUnitInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteInfo.cpp">CvVoteInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteInfo.h">CvVoteInfo.h</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteSourceInfo.cpp">CvVoteSourceInfo.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Info/CvVoteSourceInfo.h">CvVoteSourceInfo.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Player</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Player/CvPlayerOptions.cpp">CvPlayerOptions.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Player/CvPlayerOptions.h">CvPlayerOptions.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>SelectionGroup</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/SelectionGroup/CvSelectionGroup.cpp">CvSelectionGroup.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/SelectionGroup/CvSelectionGroup.h">CvSelectionGroup.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Structs</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Structs/CvStructs.h">CvStructs.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>Unit</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Unit/CvUnitMovement.cpp">CvUnitMovement.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/Unit/CvUnitMovement.h">CvUnitMovement.h</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary>WorldBuilder</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/WorldBuilder/CvWorldBuilderMapMgr.cpp">CvWorldBuilderMapMgr.cpp</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/CvGameCoreDLL/Cv/WorldBuilder/CvWorldBuilderMapMgr.h">CvWorldBuilderMapMgr.h</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>Modules</summary>
+  <ul>
+    <li>
+      <details>
+        <summary>CvGameCore</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/CMakeLists.txt">CMakeLists.txt</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/CMakePresets.json">CMakePresets.json</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackDefines.h">PythonCallbackDefines.h</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackIncludes.h">PythonCallbackIncludes.h</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackProxies.cpp">PythonCallbackProxies.cpp</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/CvGameCore/PythonCallbackProxies.h">PythonCallbackProxies.h</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Python</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CMakeLists.txt">CMakeLists.txt</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CvEventInterface.py">CvEventInterface.py</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CvGameInterface.py">CvGameInterface.py</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/CyGlobalContext.py">CyGlobalContext.py</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/PyLimitInfo.py">PyLimitInfo.py</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/PyPlayer.py">PyPlayer.py</a></li>
+          <li>
+            <details>
+              <summary>Screens</summary>
+              <ul>
+                <li>
+                  <details>
+                    <summary>Interface</summary>
+                    <ul>
+                      <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/Screens/Interface/MainInterface.py">MainInterface.py</a></li>
+                    </ul>
+                  </details>
+                </li>
+                <li>
+                  <details>
+                    <summary>WB</summary>
+                    <ul>
+                      <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/Modules/Python/Screens/WB/WBPlayerEditScreen.py">WBPlayerEditScreen.py</a></li>
+                    </ul>
+                  </details>
+                </li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>ModulesPython</summary>
+  <ul>
+    <li>
+      <details>
+        <summary>Entry</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/ModulesPython/Entry/__init__.py">__init__.py</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Screens</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/ModulesPython/Screens/MainInterface.py">MainInterface.py</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>ReadMe</summary>
+  <ul>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/ReadMe/ReadMe.txt">ReadMe.txt</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>XML</summary>
+  <ul>
+    <li>
+      <details>
+        <summary>Buildings</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Buildings/BuildingInfos.xml">BuildingInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Civics</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Civics/CivicInfos.xml">CivicInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Civilizations</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Civilizations/CivilizationInfos.xml">CivilizationInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>GameInfo</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioDefines.xml">AudioDefines.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioLooks.xml">AudioLooks.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioSocial.xml">AudioSocial.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/AudioThemes.xml">AudioThemes.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/DiplomacyInfos.xml">DiplomacyInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/EraInfos.xml">EraInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/FootstepAudioDefines.xml">FootstepAudioDefines.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/FootstepAudioTags.xml">FootstepAudioTags.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/GameSpeedInfos.xml">GameSpeedInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/GlobalDefines.xml">GlobalDefines.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/GraphicOptionInfos.xml">GraphicOptionInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/HandicapInfos.xml">HandicapInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/MainEvents.xml">MainEvents.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/VoteInfos.xml">VoteInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GameInfo/VoteSourceInfos.xml">VoteSourceInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>GlobalDefines</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/GlobalDefines/CvGlobalDefines.xml">CvGlobalDefines.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Interfaces</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Interfaces/MainInterface.xml">MainInterface.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>LeaderHeads</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/LeaderHeads/LeaderHeadInfos.xml">LeaderHeadInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Maps</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Maps/MapScripts.xml">MapScripts.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Misc</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/ArtDefines.xml">ArtDefines.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/ColorInfos.xml">ColorInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/EmphasizeInfos.xml">EmphasizeInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/GoodyInfos.xml">GoodyInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/PlayerColorInfos.xml">PlayerColorInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/ReligionInfos.xml">ReligionInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/RouteInfos.xml">RouteInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/SpecialistInfos.xml">SpecialistInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Misc/TraitInfos.xml">TraitInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Projects</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Projects/ProjectInfos.xml">ProjectInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Religions</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Religions/ReligionInfos.xml">ReligionInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Text</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Text/GameText_Civ4.xml">GameText_Civ4.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Text/GameText_Civ4Original.xml">GameText_Civ4Original.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Units</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Units/PromotionInfos.xml">PromotionInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Units/UnitCombatInfos.xml">UnitCombatInfos.xml</a></li>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/Units/UnitInfos.xml">UnitInfos.xml</a></li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>WorldBuilder</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/XML/WorldBuilder/WBDefines.xml">WBDefines.xml</a></li>
+        </ul>
+      </details>
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>art</summary>
+  <ul>
+    <li>
+      <details>
+        <summary>Effects</summary>
+        <ul>
+          <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Effects/Explosion_Sea_Small.efx">Explosion_Sea_Small.efx</a></li>
+          <li>
+            <details>
+              <summary>Maya</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Effects/Maya/Explosion_Sea_Small.maya">Explosion_Sea_Small.maya</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Interface</summary>
+        <ul>
+          <li>
+            <details>
+              <summary>Buttons</summary>
+              <ul>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel.dds">Button_CityScreen_Production_Cancel.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel.ddsx">Button_CityScreen_Production_Cancel.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_S.dds">Button_CityScreen_Production_Cancel_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_S.ddsx">Button_CityScreen_Production_Cancel_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_T.dds">Button_CityScreen_Production_Cancel_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_T.ddsx">Button_CityScreen_Production_Cancel_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_TGA.dds">Button_CityScreen_Production_Cancel_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Cancel_TGA.ddsx">Button_CityScreen_Production_Cancel_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm.dds">Button_CityScreen_Production_Confirm.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm.ddsx">Button_CityScreen_Production_Confirm.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_S.dds">Button_CityScreen_Production_Confirm_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_S.ddsx">Button_CityScreen_Production_Confirm_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_T.dds">Button_CityScreen_Production_Confirm_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_T.ddsx">Button_CityScreen_Production_Confirm_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_TGA.dds">Button_CityScreen_Production_Confirm_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Confirm_TGA.ddsx">Button_CityScreen_Production_Confirm_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry.dds">Button_CityScreen_Production_Hurry.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry.ddsx">Button_CityScreen_Production_Hurry.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_S.dds">Button_CityScreen_Production_Hurry_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_S.ddsx">Button_CityScreen_Production_Hurry_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_T.dds">Button_CityScreen_Production_Hurry_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_T.ddsx">Button_CityScreen_Production_Hurry_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_TGA.dds">Button_CityScreen_Production_Hurry_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Hurry_TGA.ddsx">Button_CityScreen_Production_Hurry_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep.dds">Button_CityScreen_Production_Sleep.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep.ddsx">Button_CityScreen_Production_Sleep.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_S.dds">Button_CityScreen_Production_Sleep_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_S.ddsx">Button_CityScreen_Production_Sleep_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_T.dds">Button_CityScreen_Production_Sleep_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_T.ddsx">Button_CityScreen_Production_Sleep_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_TGA.dds">Button_CityScreen_Production_Sleep_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_CityScreen_Production_Sleep_TGA.ddsx">Button_CityScreen_Production_Sleep_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit.dds">Button_Exit.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit.ddsx">Button_Exit.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_S.dds">Button_Exit_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_S.ddsx">Button_Exit_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_T.dds">Button_Exit_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_T.ddsx">Button_Exit_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_TGA.dds">Button_Exit_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Exit_TGA.ddsx">Button_Exit_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help.dds">Button_Help.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help.ddsx">Button_Help.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_S.dds">Button_Help_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_S.ddsx">Button_Help_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_T.dds">Button_Help_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_T.ddsx">Button_Help_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_TGA.dds">Button_Help_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Help_TGA.ddsx">Button_Help_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader.dds">Button_Leader.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader.ddsx">Button_Leader.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_S.dds">Button_Leader_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_S.ddsx">Button_Leader_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_T.dds">Button_Leader_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_T.ddsx">Button_Leader_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_TGA.dds">Button_Leader_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Leader_TGA.ddsx">Button_Leader_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap.dds">Button_Minimap.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap.ddsx">Button_Minimap.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_S.dds">Button_Minimap_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_S.ddsx">Button_Minimap_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_T.dds">Button_Minimap_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_T.ddsx">Button_Minimap_T.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_TGA.dds">Button_Minimap_TGA.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Minimap_TGA.ddsx">Button_Minimap_TGA.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn.dds">Button_Turn.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn.ddsx">Button_Turn.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_S.dds">Button_Turn_S.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_S.ddsx">Button_Turn_S.ddsx</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_T.dds">Button_Turn_T.dds</a></li>
+                <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/art/Interface/Buttons/Button_Turn_T.ddsx">Button_Turn_T.ddsx</a></li>
+                <li><a href="
