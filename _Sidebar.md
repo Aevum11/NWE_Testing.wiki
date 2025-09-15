@@ -9,7 +9,7 @@
 + [Caveman2Cosmos.ini](https://github.com/Aevum11/NWE_Testing/wiki/Caveman2Cosmos.ini)
 + [DevSetup.bat](https://github.com/Aevum11/NWE_Testing/wiki/DevSetup.bat)
 + [LaunchC2C.bat](https://github.com/Aevum11/NWE_Testing/wiki/LaunchC2C.bat)
-+ [Notes for the next breaking of save game compatability cycle.txt](https://github.com/Aevum11/NWE_Testing/wiki/Notes for the next breaking of save game compatability cycle.txt)
++ [Notes%20for%20the%20next%20breaking%20of%20save%20game%20compatability%20cycle.txt](https://github.com/Aevum11/NWE_Testing/wiki/Notes%20for%20the%20next%20breaking%20of%20save%20game%20compatability%20cycle.txt)
 + [README.md](https://github.com/Aevum11/NWE_Testing/wiki/README.md)
 + [appveyor.yml](https://github.com/Aevum11/NWE_Testing/wiki/appveyor.yml)
 + [svn_copy_exclude_list.txt](https://github.com/Aevum11/NWE_Testing/wiki/svn_copy_exclude_list.txt)
