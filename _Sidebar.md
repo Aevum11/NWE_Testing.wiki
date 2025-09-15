@@ -1,5 +1,5 @@
 <details>
-  <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki">🏠 Home</a></summary>
+  <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki">Home</a></summary>
   <ul>
     <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.editorconfig">.editorconfig</a></li>
     <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.gitattributes">.gitattributes</a></li>
@@ -20,7 +20,7 @@
 </details>
 
 <details>
-  <summary><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github">.github</a></summary>
+  <summary>.github</summary>
   <ul>
     <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.github/labeler.yml">labeler.yml</a></li>
     <li>
