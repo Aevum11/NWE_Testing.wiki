@@ -38,10 +38,10 @@
 <details>
   <summary>.vscode</summary>
   <ul>
-    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/[c_cpp_properties.json](https://github.com/Aevum11/NWE_Testing/wiki/.vscode/c_cpp_properties.json)">c_cpp_properties.json</a></li>
-    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/[extensions.json](https://github.com/Aevum11/NWE_Testing/wiki/.vscode/extensions.json)">extensions.json</a></li>
-    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/[launch.json](https://github.com/Aevum11/NWE_Testing/wiki/.vscode/launch.json)">launch.json</a></li>
-    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/[tasks.json](https://github.com/Aevum11/NWE_Testing/wiki/.vscode/tasks.json)">tasks.json</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/c_cpp_properties.json">c_cpp_properties.json</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/extensions.json">extensions.json</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/launch.json">launch.json</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/.vscode/tasks.json">tasks.json</a></li>
   </ul>
 </details>
 
