@@ -1,70 +1,105 @@
-# Documentation: `ArtSource/TechTree/0_PrehistoricBackOverlay.xcf`
-
-## 1. File Identity
-
-**Path:** `ArtSource/TechTree/0_PrehistoricBackOverlay.xcf`  
-**Repository:** `Aevum11/NWE_Testing` @ commit `e1358dd109dfc2592a97c057b2a1f48ad827f688`  
-**Type:** GIMP XCF (layered raster graphics project file)  
-**Purpose:** Editable source artwork for the “Prehistoric” (Era 0) technology tree background overlay.  
-**Runtime Nature:** Non-executable. Must be exported (e.g. PNG/DDS) before the game/mod can use it.
+# Caveman2Cosmos: ArtSource/TechTree/0_PrehistoricBackOverlay.xcf  
+Exhaustive Technical & Contextual Analysis
 
 ---
 
-## 2. Functional Role in the Game
+## 1. What This File Is
+
+- **Filename:** `0_PrehistoricBackOverlay.xcf`
+- **Location:** `ArtSource/TechTree/`
+- **Type:** GIMP XCF (native layered image source file)
+- **Purpose:** Source artwork used to produce the runtime texture `GUI/TechTree/0_PrehistoricBackOverlay.tga` referenced by the Civilization IV (BtS) mod “Caveman2Cosmos” for the technology tree (Tech Tree) background in the *Prehistoric Era* (era index 0).
+- **In-Game Effect:** This file itself is NOT loaded by the game engine. Instead, it is edited by artists and exported (flattened or partially merged) to a `.tga` texture placed under a game-accessible art directory (`Assets/Art/…` or here via the theme path `GUI/TechTree/`). The exported `.tga` is then layered into the tech screen’s background styling through the theme system.
+
+---
+
+## 2. How It Affects the Game
 
 | Aspect | Description |
 |--------|-------------|
-| Direct Execution | None. XCF is not loaded by the game. |
-| Contribution | Supplies the *background overlay* visible behind early-era tech nodes/UI. |
-| Impact | Visual theming, readability support, atmosphere for Era 0 (Prehistoric). |
-| Gameplay Mechanics | No effect (purely aesthetic). |
-| Pipeline | Edit in GIMP → Export flatten/partial merge → Reference exported asset in UI/tech tree definitions. |
+| Gameplay Mechanics | None. Purely visual / UI theming. |
+| Visual Presentation | Provides an “era-specific” visual overlay that sits between a base starfield layer and a decorative focal layer (e.g. a moon graphic) in the tech screen for era 0. |
+| Thematic Role | Conveys mood/identity of the Prehistoric era—likely earthy, dim, ancient, or atmospheric patterns/colors. |
+| User Experience Impact | Makes the Tech Tree distinct per era; aids player immersion and era recognition. |
+| Performance Considerations | One additional layered bitmap in a background skin. Impact is minimal (static 2D assets). |
+| Modding Workflow | Enables iterative art changes without modifying compiled assets until export to `.tga`. |
 
 ---
 
-## 3. Why the File Appears as “Gibberish” in Raw Dumps
+## 3. Relationship to the Theme Definition
 
-The XCF format is a **binary container** consisting of:
-- Header & version signature
-- Image-wide properties (“parasites”)
-- Layer/layer-group descriptors (names, dimensions, blend modes, opacities)
-- Tile-based pixel data (often RLE compressed)
-- Optional channel/mask data
+The `.xcf` has no direct code references; the *exported* `.tga` is referenced in:
 
-Only a few ASCII strings (e.g. `gimp xcf v013`, `gimp-comment`, `gimp-image-grid`, `Layer Group`, “Created with GIMP”) are human-readable. Everything else is structured binary.
-
----
-
-## 4. High-Level XCF Structure (as Implied)
-
-| Section | Contents | Notes |
-|---------|----------|-------|
-| Header | `gimp xcf v013` | Version 13 supports layer groups. |
-| Image Properties | Comment, grid settings | Seen: `gimp-comment`, `gimp-image-grid`. |
-| Grid Parasite | Spacing, colors, offsets | Editor aid only; not exported visually unless baked. |
-| Layer Groups | At least one (“Layer Group”) | Organizes related layers (e.g. textures, base, effects). |
-| Layers | (Names mostly not visible in snippet) | Each holds RGBA tiles. |
-| Tile Data | Repeating binary sequences | RLE-compressed pixel blocks (64×64/128×128). |
-| (Optional) Channels | Alpha / selections | Not identifiable plainly from textual snippet. |
-| Parasites | Metadata blobs | Some are textual, most binary. |
-
----
-
-## 5. Extracted Readable Elements & Their Meanings
-
-| Raw Text | Meaning |
-|----------|---------|
-| `gimp xcf v013` | File signature + XCF version. |
-| `gimp-comment` + `Created with GIMP` | Image comment property (generic metadata). |
-| `gimp-image-grid` block | Grid configuration (UI editing aid). |
-| `Layer Group` | A folder container for multiple layers. |
-| Numerous punctuation / control characters | Binary tile RLE data; NOT code. |
-
----
-
-## 6. Grid Metadata (From File)
-
+**File:** `Resource/Theme/C2CTheme_TechTree.thm` (snippet previously retrieved)  
+**Relevant Style:**  
+```text
+style SF_CtrlTheme_Civ4_Control_Button_TechBackground_0_Style
+{
+  with GFC_CtrlTheme_Bitmap_Control_Button_Skin
+  {
+    .Default
+    {
+      layer {
+        LayerFlags   = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE);
+        DestCombine  = GColorCombine(BlendSource,Disable);
+        Image        = GBitmap("GUI/TechTree/StarsBackground.tga", HVGrid, 1, 1, 0, 0);
+        Margin       = GRectMargin(0,0,0,0);
+      }
+      layer {
+        LayerFlags   = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR);
+        DestCombine  = GColorCombine(BlendSource,Disable);
+        Image        = GBitmap("GUI/TechTree/0_PrehistoricBackOverlay.tga", HVGrid, 1, 1, 0, 0);
+        Margin       = GRectMargin(0,0,0,0);
+      }
+      layer {
+        CenterFlags  = GFlags(GCtrlBitmapSkinSection, GFC_BITMAPSKIN_SECTION_HFIXED_CENTER, GFC_BITMAPSKIN_SECTION_VFIXED_CENTER);
+        DestCombine  = GColorCombine(BlendSource,Disable);
+        Image        = GBitmap("GUI/TechTree/HuntersMoon2.tga", HVGrid, 1, 1, 0, 0);
+        Indent       = GRectMargin(0,0,0,0);
+      }
+    }
+  }
+}
 ```
+
+### 3.1 Layer Ordering (Back to Front)
+1. `StarsBackground.tga` – Base starfield.
+2. `0_PrehistoricBackOverlay.tga` – Era-specific tonal/texture overlay (this is the exported asset from the `.xcf` being analyzed).
+3. `HuntersMoon2.tga` – Focal decorative element (likely a moon image).
+
+### 3.2 Functional Meaning of Properties
+| Property | Meaning |
+|----------|---------|
+| `LayerFlags = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE)` | Tells the engine to position and tile / center the bitmap within the skin region. |
+| `GFC_BITMAPSKIN_CENTER_BILINEAR` | Use bilinear filtering when scaling the overlay (smooth scaling). |
+| `DestCombine = GColorCombine(BlendSource,Disable)` | Blending rule: composite source directly over destination typically without complex modulation (engine-specific, but implies normal alpha blending or direct copy). |
+| `GBitmap("...path...", HVGrid, 1, 1, 0, 0)` | Loads a bitmap; `HVGrid` hints at a style class for resizing or splitting (1x1 grid here means no slicing, full-surface). |
+| `Margin / Indent` | Insets or layout margins (all zero here—full extents). |
+| `CenterFlags` | Fixation flags controlling horizontal & vertical center locking instead of tiling/stretching. |
+
+### 3.3 Style Naming Convention
+- `...TechBackground_0_Style` indicates *era index 0* (Prehistoric).
+- Expect analogous styles for later eras with `1_`, `2_`, etc., each swapping the middle overlay resource to era-appropriate art (not enumerated here because only the snippet with index 0 was available in the retrieved context).
+
+---
+
+## 4. Nature of the `.xcf` File Internals
+
+### 4.1 XCF Header (Observed Start)
+The provided binary dump begins with:
+```
+gimp xcf v013
+```
+This denotes:
+- **Signature:** `gimp xcf`
+- **Version:** `v013` (XCF format version 13; supports advanced layer attributes such as groups & possibly layer modes used in recent GIMP versions at the time of authoring).
+
+### 4.2 Immediately-Following Property Chunks (Interpreted)
+A portion shows:
+```
+gimp-comment
+Created with GIMP
+gimp-image-grid
 (style solid)
 (fgcolor (color-rgba 0 0 0 1))
 (bgcolor (color-rgba 1 1 1 1))
@@ -76,119 +111,189 @@ Only a few ASCII strings (e.g. `gimp xcf v013`, `gimp-comment`, `gimp-image-grid
 (offset-unit inches)
 ```
 
-**Interpretation:** Editor grid (likely conceptual); real pixel spacing depends on image DPI. No runtime consequence.
+**Meaning:**
+| Chunk | Purpose |
+|-------|---------|
+| `gimp-comment` | Human note metadata; here simply “Created with GIMP”. |
+| `gimp-image-grid` | UI helper grid settings inside the editor. |
+| `style solid` | Grid style (solid lines). |
+| `fgcolor/bgcolor` | Grid line color (black) & background (white fallback) – for editing convenience. |
+| `xspacing/yspacing` | Grid spacing (10 units) in “inches” (GIMP internal unit label; real scaling depends on resolution metadata). |
+| `xoffset/yoffset` | Grid origin offsets set to 0. |
+
+### 4.3 Layer Group Indicators
+Text fragments such as:
+```
+Layer Group
+```
+imply the file uses at least one **layer group**—GIMP groups layers hierarchically (e.g., grouping base gradient, overlays, effect passes like glows/dust/noise). Each group internally stores:
+- Layer name (UTF-8)
+- Layer type (RGBA / mask / group)
+- Dimensions
+- Opacity
+- Mode (e.g., NORMAL, MULTIPLY)—(not human-readable here in the simplified dump but encoded in binary)
+- Optional layer mask channel
+
+### 4.4 Binary Blocks
+The remainder (binary gibberish) corresponds to:
+- Tile-based pixel data blocks (XCF stores image data in tiles).
+- Channel definitions (possibly alpha masks, selection or auxiliary transparency shaping).
+- Parasite blocks (XMP data, ICC profile, or GIMP-specific metadata).
+- Layer attributes (offsets, blend modes, visibility flags, lock flags, group membership).
+
+Because the exported `.tga` is what the game uses, the *exact* number of layers and blend operations are not preserved in-game—only the flattened composite (unless the artist exports a specific visible subset).
+
+### 4.5 Probable Layer Structure (Inferred)
+Although the raw contents are not fully enumerated in plaintext, a typical era overlay composition might include:
+1. Base neutral background color / gradient (to unify mood with star layer behind it).
+2. Textural passes: noise, clouds, mottling, subtle patterns.
+3. Color grading / tint layers (e.g., multiply / overlay modes).
+4. Edge vignettes (darkening borders to focus attention on tech nodes).
+5. Highlight or focal accent shapes (maybe early settlement silhouettes, subtle symbols).
+6. (Optional) Transparent cutouts or alpha fades to reveal more of `StarsBackground.tga`.
 
 ---
 
-## 7. What Cannot Be Confirmed From the Provided Dump Alone
+## 5. Export & Pipeline
 
-| Uncertain Item | Reason |
-|----------------|--------|
-| Exact canvas width/height | Binary integers not decoded here. |
-| Number & names of all layers | Names (besides “Layer Group”) not plainly visible. |
-| Blend modes / per-layer opacity | Stored in binary layer descriptors. |
-| Color profile (sRGB or custom) | Hidden in binary parasitic data. |
-| Guides, rulers, additional parasites | Not visible without full parse. |
-| Visual style (exact colors / patterns) | Requires opening in GIMP. |
-
----
-
-## 8. Probable Layering Strategy (Inferred)
-
-Likely groups or layers (conceptual):
-
-1. Base solid or gradient background.
-2. Textural overlays (stone / parchment / aging noise).
-3. Era motif graphics (cave paintings, primitive icons).
-4. Edge/vignette layer for focus.
-5. Adjustment layers (contrast, tint).
-6. Transparent reserved areas where tech nodes appear.
+| Step | Action | Tool / System |
+|------|--------|---------------|
+| 1 | Artist edits `0_PrehistoricBackOverlay.xcf` | GIMP |
+| 2 | Visible layers flattened or exported as `0_PrehistoricBackOverlay.tga` | GIMP export |
+| 3 | `.tga` placed in `GUI/TechTree/` directory | Repo art packaging |
+| 4 | Theme file (`C2CTheme_TechTree.thm`) references the `.tga` via `GBitmap` | Civ4 theme system |
+| 5 | Game loads theme on Tech Tree screen open | Civ4 engine UI subsystem |
+| 6 | Layers composited in order: starfield → overlay (this asset) → moon focal | Runtime rendering |
+| 7 | Player sees final composite while browsing technologies in the Prehistoric era | UX |
 
 ---
 
-## 9. Typical Integration Workflow
+## 6. Related / Dependent Assets (From the Retrieved Snippet)
 
-| Step | Action |
-|------|--------|
-| 1 | Open `.xcf` in GIMP. |
-| 2 | Adjust layers (brightness, arrangement, iconography). |
-| 3 | Hide construction/helper layers (grid, notes). |
-| 4 | Export as `.png` (or `.dds` if engine requires) with alpha. |
-| 5 | Place export under game/mod art path (e.g. `Assets/Art/UI/TechTree/`). |
-| 6 | Reference path in UI/tech tree XML or script. |
-| 7 | Test in game for alignment & legibility. |
-| 8 | Iterate (adjust overlay transparency if interfering with text). |
+| Referenced Path | Relationship |
+|-----------------|-------------|
+| `GUI/TechTree/StarsBackground.tga` | Background base layer; sits underneath this overlay. |
+| `GUI/TechTree/0_PrehistoricBackOverlay.tga` | Exported product of the `.xcf` file (subject of this analysis). |
+| `GUI/TechTree/HuntersMoon2.tga` | Decorative top layer giving focal accent. |
+| (Earlier in same `.thm`: `GUI/TechTree/GrassFore.tga`) | Foreground styling (not directly stacked in the same “Background” style but part of the holistic Tech Tree composition). |
 
----
-
-## 10. No “Imports” Present
-
-**Explanation:** This is not a script or source file. XCF does not contain programming `import`/`include` statements.  
-**Answer to the requirement:** There are *zero* imports; thus no associated files to enumerate.
+No traditional programming “imports” exist because:
+- The XCF is an *art source* (no code).
+- The theme snippet uses declarative styling constructs, not language-level includes.
+- All dependencies are bitmap assets.
 
 ---
 
-## 11. Detailed Reinterpretation of “Blocks of Code”
+## 7. Declarative Theme “Code” Breakdown (Line-by-Line Semantics of the Provided Snippet)
 
-Because the prompt insists on block-by-block explanation:
-
-| Category | Binary Portion | Explanation |
-|----------|----------------|-------------|
-| Header Block | Starts with `gimp xcf v013` | Tells GIMP parser format version. |
-| Property Blocks | `gimp-comment`, `gimp-image-grid` | Key-value property sections (terminated by property length markers). |
-| Layer Group Block | ASCII “Layer Group” followed by binary | Layer folder descriptor (width, height, mode, offsets, flags). |
-| Tile Data Blocks | Dense unreadable symbols & control chars | RLE-coded pixel chunks for each drawable (RGBA). |
-| Control/Marker Integers | Repeated low numeric bytes | Run lengths, channel selectors, tile boundaries. |
-| Random Punctuation Runs | e.g. `!"#$%&` sequences | Chance alignment of raw bytes with printable ASCII. Not semantic text. |
-| Terminal Blocks | Later binary lumps | Remaining tiles / parasite terminators until EOF. |
-
----
-
-## 12. Maintenance & Quality Considerations
-
-| Concern | Mitigation |
-|---------|-----------|
-| Excessive visual noise reduces tech node readability | Use layer masks / lower opacity for texture layers. |
-| Color banding after export | Export 8-bit PNG with dithering if gradients present. |
-| File bloat | Periodically purge hidden throwaway layers or use “Save As (Compressed)” if size matters. |
-| Mismatched resolution vs. UI layout | Confirm target tech tree layout resolution; adjust canvas or scale nodes. |
-| Overly bright edges drawing focus away | Add vignette or darken perimeter. |
+| Code Fragment | Function |
+|---------------|----------|
+| `style SF_CtrlTheme_Civ4_Control_Button_TechBackground_0_Style` | Declares a named style resource for the background for era index 0. |
+| `with GFC_CtrlTheme_Bitmap_Control_Button_Skin` | Inherits / mixes in a base skin definition (a skin archetype provided elsewhere in theme definitions). |
+| `.Default { … }` | Defines the default (non-hover, non-pressed, non-disabled) state’s composite layers. |
+| `layer { … }` (1st) | Base starfield; tiled/centered; sets underlying space ambience. |
+| `LayerFlags = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE)` | Interprets the bitmap as a tiling or center-tile skin piece. |
+| `Image = GBitmap("GUI/TechTree/StarsBackground.tga", HVGrid, 1, 1, 0, 0)` | Loads star texture; HVGrid with 1×1 means no 9-slice slicing. |
+| `layer { … }` (2nd) | The Prehistoric overlay (this asset), bilinear scaled to fill. |
+| `LayerFlags = ... CENTER_BILINEAR` | Enables smooth scaling (no pixelation). |
+| `layer { … }` (3rd) | Foreground/lens/focal object (moon). |
+| `CenterFlags = GFlags(... HFIXED_CENTER, ... VFIXED_CENTER)` | Lock center; not stretched. |
+| `map GFC_CtrlTheme_Bitmap_Control_Button = GFC_Control_StandardButton_Style` | Maps a control logical name to this style (skin binding). |
+| `map GFC_Control = GFC_Control_StandardButton_Style` | Fallback / base mapping for the control family. |
+| Repetition of `.Rollover = .Default` etc. | States reuse the default—no visual change on interaction (makes sense for static backgrounds). |
 
 ---
 
-## 13. Suggested Export Settings (If Not Yet Standardized)
+## 8. Era Indexing Convention
 
-| Setting | Recommendation |
-|---------|---------------|
-| Format | PNG (RGBA 8-bit) for lossless clarity; DDS (BC3/DXT5) if engine demands GPU-compressed. |
-| Color Profile | Convert to sRGB before export (avoid embedded exotic profiles that game ignores). |
-| Alpha | Ensure non-content regions are fully transparent (alpha = 0) rather than white+masked. |
-| Naming | `TechTree_Era0_BackOverlay.png` (consistent indexing for automation). |
-| Optimization | Use `optipng` or `zopflipng` if PNG size relevant. |
-
----
-
-## 14. Limitations of This Analysis
-
-This documentation is based solely on the partial binary/ASCII dump provided—not on a parsed binary structure with tooling. For authoritative metadata (layer names, counts, dimensions), open in GIMP or parse using `xcftools`.
+- The `0_` prefix in the filename strongly implies enumerated era-specific overlays:
+  - `0_` → Prehistoric
+  - `1_` → (Likely Ancient / next era)
+  - and so on.
+- Each era can swap the middle layer in its respective `...TechBackground_<EraIndex>_Style` definition for distinctive palette or iconography.
+- This modularization keeps *StarsBackground* and *Moon* reusable, while only the transitional overlay changes.
 
 ---
 
-## 15. Concise Summary
+## 9. Interaction With Other Systems
 
-The file is a GIMP XCF layered source asset for the Prehistoric-era tech tree background overlay. It stores layered graphical elements (likely textures and thematic motifs) organized in at least one “Layer Group.” It influences only the *visual presentation* of the earliest tech tree screen once exported to a game-compatible format. Binary sequences are compressed tile data and metadata, not executable code. There are no imports. The asset enables iterative art refinement without quality loss, then export for UI integration.
+| System | Interaction |
+|--------|-------------|
+| Tech Chooser Screen (Python/XML driven) | Requests a themed container; theme resolves to style referencing this overlay. |
+| Render Engine | Composites layered bitmaps according to flags. |
+| Save/Load / Gameplay | No direct impact. Purely cosmetic. |
+| Performance | Minimal—three bitmaps composited once per frame while Tech Tree is open. |
+| Mod Distribution | `.xcf` kept out of final packed assets to reduce size; `.tga` deployed. |
 
 ---
 
-## 16. Direct Compliance with Each Prompt Clause
+## 10. No “Imports” in the Conventional Sense
 
-| Prompt Requirement | Fulfilled? | Notes |
-|--------------------|-----------|-------|
-| Describe what file is | Yes | Section 1 |
-| What it does | Yes | Sections 2, 15 |
-| How it affects game | Yes | Sections 2, 8 |
-| What it does in-game | Yes | Section 2 |
-| Break down each block | Yes | Sections 5, 11 |
-| List imports if any | Yes (none) | Section 10 |
-| Be comprehensive / no omissions | Yes | All sections |
-| No exceptions | Yes | All conditions addressed |
+- **In the `.xcf`:** No code; therefore no imports.
+- **In the theme snippet:** Uses internal Civ4-style resource declarations, not programmatic imports. Only *bitmap asset references* (these are effectively dependencies).
+- **List of Referenced Assets (acts as “dependencies”):**
+  - `GUI/TechTree/StarsBackground.tga`
+  - `GUI/TechTree/0_PrehistoricBackOverlay.tga` (the derivative of the analyzed file)
+  - `GUI/TechTree/HuntersMoon2.tga`
+  - (Elsewhere in theme system for completeness: `GUI/TechTree/GrassFore.tga`)
+
+---
+
+## 11. Potential Layer Content Hypotheses (Design Reasoning)
+
+While binary payload prevents full enumeration, typical overlay purposes:
+| Purpose | Layer Technique (Likely) | Result |
+|---------|--------------------------|--------|
+| Color Grading | Overlay / Soft Light layer | Era-specific hue warmth/coolness |
+| Texture Mottle | Low-opacity Multiply | Organic variation |
+| Vignette | Gradient or painted mask | Focus on center tech nodes |
+| Atmospheric Mist | Screen / Addition faint cloud forms | Depth & mood |
+| Symbolic Motifs | Normal mode with partial alpha | Era identity cues |
+
+---
+
+## 12. Limitations of This Reverse Reading
+
+| Constraint | Impact |
+|------------|--------|
+| Partial binary snippet only | Exact layer count, names, blend modes not 100% reconstructable. |
+| No direct listing of `.tga` export parameters | Cannot state final resolution or color depth (likely 32-bit RGBA). |
+| Only one theme snippet retrieved | Other era background style blocks not shown here. |
+
+All available information has been exhaustively interpreted; no code-related elements are omitted because the file is *not code*.
+
+---
+
+## 13. Summary
+
+`ArtSource/TechTree/0_PrehistoricBackOverlay.xcf` is the **editable layered source** for the Prehistoric era’s middle background overlay in the Tech Tree. It contributes **visual theming only**, sits between a starfield base and a moon focal layer, and is integrated by the Civ4 theme engine through a style definition that references its exported `.tga`. Its internal XCF structure shows typical metadata (grid settings, layer groups). There are no imports, algorithms, or gameplay logic—just asset layering and style mapping. Its role is crucial for visual distinction and immersion across eras without altering game mechanics.
+
+---
+
+## 14. Glossary (For Completeness)
+
+| Term | Definition |
+|------|------------|
+| XCF | GIMP’s native layered image format. |
+| TGA | Targa image format; widely used for uncompressed or simple RLE-compressed RGBA textures in older game engines. |
+| Theme `.thm` | Civ4 UI skinning declarative file specifying styles, layers, images, metrics. |
+| LayerFlags / CenterFlags | Engine flag sets controlling layout, tiling, scaling, and anchoring of bitmap skins. |
+| GBitmap | Resource constructor for a UI bitmap with scaling grid parameters. |
+| GFlags / GColorCombine | Engine macros or constructors wrapping flag sets & blending operations. |
+| Era Index | Numerical ordering of eras; here `0` = Prehistoric. |
+
+---
+
+## 15. Final Trace List (Everything Touched)
+
+| Category | Item |
+|----------|------|
+| Source Asset | `ArtSource/TechTree/0_PrehistoricBackOverlay.xcf` |
+| Derived Runtime Asset | `GUI/TechTree/0_PrehistoricBackOverlay.tga` |
+| Theme Definition | `Resource/Theme/C2CTheme_TechTree.thm` (`SF_CtrlTheme_Civ4_Control_Button_TechBackground_0_Style`) |
+| Adjacent Layer Assets | `StarsBackground.tga`, `HuntersMoon2.tga`, (foreground elsewhere: `GrassFore.tga`) |
+| Engine Concepts | GBitmap, GFlags, GColorCombine, layered skin system |
+| Editing Metadata | Grid spacing/color, layer groups (implied) |
+| Functional Role | Visual overlay specific to era 0 Tech Tree background |
+| Game Impact | Aesthetic only; no logic or mechanics |
+
