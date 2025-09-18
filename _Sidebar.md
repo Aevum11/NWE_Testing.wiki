@@ -22,7 +22,7 @@
 <details>
   <summary>.github</summary>
   <ul>
-    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/labeler.yaml">labeler</a></li>
+    <li><a href="https://github.com/Aevum11/NWE_Testing/wiki/labeler.yaml">labeler.yaml</a></li>
     <li>
       <details>
         <summary>workflows</summary>
