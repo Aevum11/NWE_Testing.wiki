@@ -7,32 +7,6 @@ Python Version: Python 2.x (evidenced by `unicode` type checks and old-style pri
 
 ---
 
-## Table of Contents
-1. Overview
-2. Imported Modules and Their Origins
-3. Global Engine Handles
-4. Event and Screen ID Generators
-5. Font / Popup Layout Constants
-6. Debug and Error Redirection Classes
-7. Custom Exception Hook
-8. Combat Message Construction System
-   - 8.1. `combatDetailMessageBuilder`
-   - 8.2. `combatMessageBuilder`
-   - 8.3. Translation Key Patterns
-   - 8.4. Data Object Expectations (`cdUnit`)
-9. In‑Game Messaging Utilities
-   - 9.1. `sendMessage`
-   - 9.2. `sendImmediateMessage`
-10. Line‑by‑Line Commentary
-11. How This File Affects Gameplay
-12. Interaction with Other Systems (DLL, XML, UI, BUG Event Model)
-13. Potential Edge Cases / Constraints
-14. Maintainability / Refactoring Opportunities
-15. Security / Stability Considerations
-16. Summary
-
----
-
 ## 1. Overview
 
 `CvUtil.py` centralizes lightweight helpers for:
