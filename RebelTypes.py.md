@@ -1,25 +1,5 @@
 # Caveman2Cosmos – RebelTypes.py Deep-Dive
 
-## Table of Contents
-1. Overview
-2. File Purpose in the Mod Ecosystem
-3. Import Analysis
-4. Global Data Structures
-5. Function-Level Breakdown
-6. Civilization ID Resolution Block
-7. Rebel Mapping Assignment Block
-8. How This Data Is Consumed In-Game
-9. Interaction with Revolution System Options (Config + UI)
-10. Selection Algorithm Walkthrough (End‑to‑End Flow)
-11. Fallback Logic and Art Style Substitution
-12. Edge Cases, Omissions, and Mod Extensibility Considerations
-13. Performance / Design Observations
-14. Risks and Potential Improvements
-15. Glossary of Referenced External APIs
-16. Trace of Related References (Cross-File)
-17. Summary
-
-
 ---
 
 ## 1. Overview
